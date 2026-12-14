@@ -1,0 +1,5 @@
+{"data":{"items":[
+  {"id":"A","metrics":{"views":5000,"comments":20}},
+  {"id":"B","metrics":{"views":800,"comments":12}},
+  {"id":"C","metrics":{"views":null,"comments":3}}
+]},"page":{"has_more":false}}
