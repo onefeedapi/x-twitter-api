@@ -35,3 +35,9 @@ python3 report.py --live "coffee" --sort latest --max-price 0.04
 GET /v1/x/posts/search accepts a keyword or search operator such as `from:handle`. Choose `latest` or `popular` to select the page before ranking it locally. The tool reads `data.items[].metrics.comments` and `metrics.views`. It never follows a cursor automatically.
 
 每次运行实时查询都会发起一笔新请求，最多一页。请先核对定价和预算，空结果及部分异常也可能计费。不要将密钥写入代码或提交到 GitHub。
+
+**[X 帖子回复率](https://onefeedapi.com/apis/x/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=x-twitter-api&utm_content=field_note)**
+
+先检查曝光基数。两条帖子同样每千次浏览获 10 条回复，样本可能分别只有 100 和 10 万次浏览。
+
+Keep the view count visible when two posts tie on replies per thousand views.
